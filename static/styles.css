@@ -1,0 +1,84 @@
+/* styles.css */
+
+body {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#navbar {
+    background-color: #333;
+    padding: 10px;
+    display: flex;
+    align-items: left;
+}
+
+
+.banner-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 20;
+}
+
+#regression-equation {
+    font-family: 'Latin Modern Math', 'TeX Gyre Pagella Math', 'STIX Math', serif;
+    font-size: 24px;
+    line-height: 1.6;
+    text-align: center;
+    font-style: italic; 
+}
+
+#chart-section {
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 97%;
+    height: auto;
+}
+
+.chart-image {
+    width: 97%;
+    height: auto;
+}
+
+.nav-btn {
+    background-color: #555;
+    color: #000;
+    padding: 10px 20px;
+    margin: 5px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.nav-btn:hover {
+    background-color: #61b105;
+}
+
+.ticker-label {
+    margin-right: 10px;
+    color: #ffffff;
+}
+
+.month-input {
+    padding: 10px;
+    font-size: 16px;
+    width: 45px;
+    margin-right: 10px;
+    text-align: center;
+}
+
+.year-input {
+    padding: 10px;
+    font-size: 16px;
+    width: 65px;
+    margin-right: 10px;
+    text-align: center;
+}
+
+.ml-auto {
+    margin-left: auto; /* Align the button to the right */
+}
